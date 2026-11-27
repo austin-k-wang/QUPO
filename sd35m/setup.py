@@ -1,0 +1,29 @@
+from setuptools import setup, find_packages
+
+setup(
+    name="qupo-sd35m",
+    version="0.1.0",
+    packages=find_packages(),
+    python_requires=">=3.10",
+    install_requires=[
+        "torch==2.6.0",
+        "torchvision==0.21.0",
+        "transformers==4.40.0",
+        "accelerate==1.4.0",
+        "diffusers==0.33.1",
+        "numpy==1.26.4",
+        "pandas==2.2.3",
+        "scipy==1.15.2",
+        "pillow==10.4.0",
+        "tqdm==4.67.1",
+        "wandb==0.18.7",
+        "requests==2.32.3",
+        "matplotlib==3.10.0",
+        "peft==0.10.0",
+        "huggingface-hub==0.29.1",
+        "tokenizers==0.19.1",
+        "absl-py==2.1.0",
+        "ml_collections==1.0.0",
+        "sentencepiece==0.2.0",
+    ],
+)

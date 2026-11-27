@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Environments and credentials
+.env
+.env.*
+.venv/
+venv/
+env/
+*.pem
+*.key
+
+# Editors and local agents
+.cursor/
+.idea/
+.vscode/
+.DS_Store
+third_party/
+**/third_party/
+
+# Training and evaluation artifacts
+logs/
+wandb/
+outputs/
+**/outputs/
+checkpoint-*/
+checkpoints/
+*.log
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Generated analysis
+**/score_records/
+**/generations/
+**/analysis/
+**/plots/
